@@ -1,0 +1,48 @@
+body{
+    background-color:  rgb(238, 230, 218);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Heading */
+h1{
+    color:blueviolet;
+    position:sticky;
+    top:0;
+    background-color:  rgb(238, 230, 218);
+}
+
+/* Card-Style */
+.card{
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+/* Card-Image */
+.card img{
+    height: 240px;
+    object-fit: cover;
+}
+
+/* card-hover */
+.card-hv .card:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Grid-Box */
+.grid-box{
+    background-color: whitesmoke;
+    padding:50px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* hover-effect */
+.grid-box:hover{
+    transform:rotate3d(1.01, 1.01, 1.01, 360deg);
+    transition: 0.3s;
+}

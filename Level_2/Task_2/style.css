@@ -1,0 +1,149 @@
+/* Default Styling */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e2d1d1;
+}
+
+/* Navbar */
+.navbar{
+    background-color: #716b6b;
+    color:whitesmoke;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    position:sticky;
+    top:0;
+}
+
+/* logo */
+.logo{
+    font-size:25px;
+    font-weight:bold;
+}
+
+/* nav-links */
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+/* Nav links */
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+/* Nav-link hover */
+.nav-links a:hover{
+    color:yellowgreen;
+    text-decoration:underline;
+}
+
+/* Hamburger */
+.hamburger{
+    display:none;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* Hero-section */
+.hero-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 40px;
+    gap:50px;
+}
+
+/* Hero text */
+.hero-text{
+    max-width:500px;
+}
+
+/* Hero text h1 */
+.hero-text h1{
+    font-size:45px;
+    color:cornflowerblue;
+    margin-bottom:20px;
+}
+
+/* herotext p */
+.hero-text p{
+    font-size:18px;
+    margin-bottom: 20px;
+    color:#333;
+}
+
+/* Button */
+.hero-text button{
+    padding:12px 20px;
+    border:none;
+    background-color:cornflowerblue;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* button hover */
+.hero-text button:hover{
+    background-color:darkblue;
+}
+
+/* Hero Image */
+.hero-image img{
+   width:400px;
+   border-radius:10px;
+}
+
+/* Image hover effect */
+.hero-image img:hover{
+    transform:scale(1.05);
+    transition:transform 0.3s ease;
+}
+
+/* Media Queries */
+@media(max-width:768px){
+
+    /* hero section Mobile */
+    .hero-section{
+        flex-direction:column;
+        text-align:center;
+    }
+    /* Image Responsive */
+    .hero-image img{
+        width:100%;
+        max-width: 350px;
+    }
+
+    /* Hamburger */
+    .hamburger{
+        display:block;
+    }
+
+    /* Hide menu */
+    .nav-links{
+        display:none;
+        flex-direction:column;
+        background-color:#716b6b;
+        position:absolute;
+        top:80px;
+        right:0;
+        width:200px;
+        padding:20px;
+    }
+
+    /* active menu */
+    .nav-links.active{
+        display:flex;
+    }
+}
